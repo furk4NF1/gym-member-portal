@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="tr"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Hesabına giriş yap · GYM</title>
+<link rel="stylesheet" href="/site.css"><link rel="stylesheet" href="/account.css">
+<script type="module" src="/site.js"></script><script type="module" src="/account.js"></script>
+</head><body data-page="login">
+<header data-site-header></header>
+<main id="main" class="account-wrap auth-layout">
+  <section class="auth-story">
+    <span class="eyebrow">SENİN HİKÂYEN BURADA BAŞLIYOR</span>
+    <h1>Hedefin belli.<br><span>İlk adım senin.</span></h1>
+    <p>Derslerini seç, antrenörünle buluş ve üyeliğini tek yerden takip et.</p>
+    <img src="/medya/Gemini_Generated_Image_71kiu371kiu371ki.png" alt="GYM antrenman alanı" width="520" height="390">
+    <a href="/Education.html" class="text-link">Eğitimleri keşfet</a>
+  </section>
+  <section class="account-card auth-card" aria-labelledby="auth-title">
+    <nav class="auth-tabs" aria-label="Giriş türü"><a href="/kilit.html" data-mode="login">Üye girişi</a><a href="/kilit.html?mode=register" data-mode="register">Kayıt ol</a><a href="/kilit.html?mode=admin" data-mode="admin">Yönetici</a></nav>
+    <h2 id="auth-title">Tekrar hoş geldin</h2><p id="auth-description" class="muted">Derslerini ve üyeliğini yönetmek için giriş yap.</p>
+    <div id="session-banner" class="notice" hidden></div>
+    <div id="page-message" class="feedback" role="status" aria-live="polite" hidden></div>
+    <form id="auth-form" class="form-stack">
+      <label id="name-field" hidden>Ad soyad<input name="name" autocomplete="name" minlength="2" maxlength="80"></label>
+      <label>E-posta adresi<input name="email" type="email" autocomplete="username" required maxlength="254" placeholder="ornek@eposta.com"></label>
+      <label>Parola<span class="password-field"><input name="password" id="auth-password" type="password" autocomplete="current-password" required maxlength="128"><button type="button" data-password-target="auth-password" aria-label="Parolayı göster" aria-pressed="false">Göster</button></span></label>
+      <p id="password-hint" class="field-hint" hidden>En az 10 karakter kullan. Harf, rakam ve işaretleri birleştirerek güçlü bir parola oluştur.</p>
+      <label id="repeat-field" hidden>Parola tekrar<input name="repeatPassword" type="password" autocomplete="new-password" maxlength="128"></label>
+      <button type="submit" class="button primary full-width" id="auth-submit">Giriş yap</button>
+    </form>
+    <p class="auth-note" id="auth-note">Hesabın yok mu? Kayıt ol sekmesinden ücretsiz hesap oluşturabilirsin.</p>
+    <p class="auth-note">Parolanı unuttuysan <a href="/iletişim.html">salon yönetimiyle iletişime geç</a>.</p>
+  </section>
+</main><footer data-site-footer></footer>
+</body></html>

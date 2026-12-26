@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="tr"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Üye paneli · GYM</title><link rel="stylesheet" href="/site.css"><link rel="stylesheet" href="/account.css">
+<script type="module" src="/site.js"></script><script type="module" src="/account.js"></script>
+</head><body data-page="member">
+<header data-site-header></header>
+<main id="main" class="account-wrap portal">
+  <div class="portal-heading"><div><span class="eyebrow">ÜYE PANELİ</span><h1 id="greeting">Hesabın yükleniyor…</h1><p class="muted">Bir sonraki antrenmanına buradan hazırlan.</p></div><button class="button secondary" data-logout>Çıkış yap</button></div>
+  <div id="page-message" class="feedback" role="status" aria-live="polite" hidden></div>
+  <div id="member-content" hidden>
+    <section id="member-stats" class="stat-grid" aria-label="Hesap özeti"></section>
+    <nav class="section-tabs" aria-label="Hesap bölümleri"><a href="#requests">Başvurularım</a><a href="#booking">Yeni başvuru</a><a href="#membership">Üyelik</a><a href="#profile">Profilim</a></nav>
+    <div class="portal-columns">
+      <section class="account-card" id="requests"><div class="section-heading"><div><span class="eyebrow">PROGRAMIN</span><h2>Başvurularım</h2></div><label class="filter-label">Durum<select id="booking-filter"><option value="all">Tümü</option><option value="pending">Bekleyen</option><option value="approved">Onaylanan</option><option value="rejected">Reddedilen</option><option value="cancelled">İptal edilen</option></select></label></div><div id="booking-list"></div></section>
+      <section class="account-card" id="booking"><span class="eyebrow">BİR SONRAKİ ADIM</span><h2>Yeni başvuru</h2><p class="muted">Başvurun salon yönetimine iletilir. Onay durumunu buradan takip edebilirsin.</p>
+        <form id="booking-form" class="form-stack"><label>Başvuru türü<select name="kind" id="booking-kind"><option value="trainer">Antrenör seansı</option><option value="course">Eğitim</option><option value="workshop">Workshop</option></select></label><label>Seçimin<select name="itemId" id="booking-item" required></select></label><p id="booking-description" class="field-hint"></p><label id="date-field">Tercih ettiğin tarih<input type="date" name="preferredDate" id="booking-date"></label><label>Notun <span class="muted">(isteğe bağlı)</span><textarea name="note" maxlength="500" rows="3" placeholder="Uygun saatini veya sormak istediklerini yazabilirsin."></textarea></label><button type="submit" class="button primary">Başvuru gönder</button></form>
+      </section>
+    </div>
+    <section class="account-card" id="membership"><span class="eyebrow">SANA UYGUN PLAN</span><h2>Üyeliğim</h2><div id="membership-status"></div><p class="muted">Planlar proje için örnektir. Başvuru sırasında ödeme alınmaz; üyelik yönetici onayından sonra etkinleşir.</p><div id="plan-list" class="plan-grid"></div></section>
+    <div class="portal-columns" id="profile">
+      <section class="account-card"><span class="eyebrow">HESABIN</span><h2>Profil bilgileri</h2><form id="profile-form" class="form-stack"><label>Ad soyad<input name="name" required minlength="2" maxlength="80" autocomplete="name"></label><label>E-posta<input name="email" type="email" readonly aria-describedby="email-note"></label><p id="email-note" class="field-hint">Bu adres hesabının giriş adresidir.</p><label>Telefon <span class="muted">(isteğe bağlı)</span><input name="phone" type="tel" maxlength="30" autocomplete="tel"></label><button type="submit" class="button primary">Bilgilerimi kaydet</button></form></section>
+      <section class="account-card"><span class="eyebrow">GÜVENLİK</span><h2>Parolayı değiştir</h2><p class="muted">Parolan değiştiğinde açık oturumların kapanır.</p><form id="password-form" class="form-stack"><label>Mevcut parola<input name="currentPassword" type="password" required autocomplete="current-password" maxlength="128"></label><label>Yeni parola<input name="newPassword" type="password" required minlength="10" maxlength="128" autocomplete="new-password"></label><label>Yeni parola tekrar<input name="repeatPassword" type="password" required minlength="10" maxlength="128" autocomplete="new-password"></label><button type="submit" class="button secondary">Parolayı güncelle</button></form></section>
+    </div>
+  </div>
+</main><footer data-site-footer></footer>
+</body></html>

@@ -1,0 +1,13 @@
+{
+  "name": "gym-uye-portali",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "GYM üye ve yönetici portalı — yerel SQLite veritabanı",
+  "engines": { "node": ">=24.0.0" },
+  "scripts": {
+    "start": "node server.mjs",
+    "init-admin": "node scripts/init-admin.mjs",
+    "test": "node --test tests/*.test.mjs"
+  }
+}
